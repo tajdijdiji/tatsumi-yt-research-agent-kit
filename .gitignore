@@ -1,0 +1,13 @@
+# 秘密情報
+.env
+.env.*
+!.env.example
+
+# 自分のリサーチ結果（YouTube API データは30日で削除する決まりのため、共有しない）
+research/*
+!research/.gitkeep
+
+# OS / Python
+.DS_Store
+__pycache__/
+*.pyc

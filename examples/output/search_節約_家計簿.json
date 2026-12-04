@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "kind": "search",
+    "keyword": "節約 家計簿",
+    "condition": "キーワード「節約 家計簿」／直近90日／並び順 viewCount／長さ any／地域 JP／言語 ja／最大50件",
+    "fetched_at": "2026-12-04T22:40:30+00:00",
+    "quota_used": "search 1回 + その他 2",
+    "dry_run": true
+  },
+  "rows": [
+    {
+      "video_id": "sample_video_08",
+      "url": "https://www.youtube.com/watch?v=sample_video_08",
+      "title": "子ども2人の家計簿 公開します",
+      "published_at": "2026-11-02T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 512687,
+      "likes": 12817,
+      "comments": 1281,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_07",
+      "url": "https://www.youtube.com/watch?v=sample_video_07",
+      "title": "100均で揃える節約キッチン道具10選",
+      "published_at": "2026-11-08T10:00:00Z",
+      "duration": "6:30",
+      "duration_sec": 390,
+      "views": 255807,
+      "likes": 6395,
+      "comments": 639,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_05",
+      "url": "https://www.youtube.com/watch?v=sample_video_05",
+      "title": "節約ママの1週間3000円献立",
+      "published_at": "2026-11-03T10:00:00Z",
+      "duration": "8:12",
+      "duration_sec": 492,
+      "views": 129512,
+      "likes": 3237,
+      "comments": 323,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_06",
+      "url": "https://www.youtube.com/watch?v=sample_video_06",
+      "title": "まとめ買いで食費を下げる5つのコツ",
+      "published_at": "2026-11-14T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 19557,
+      "likes": 488,
+      "comments": 48,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_04",
+      "url": "https://www.youtube.com/watch?v=sample_video_04",
+      "title": "節約しすぎて失敗した話と立て直し方",
+      "published_at": "2026-11-02T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 10779,
+      "likes": 269,
+      "comments": 26,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_12",
+      "url": "https://www.youtube.com/watch?v=sample_video_12",
+      "title": "AIに家計簿を整理させてみた結果",
+      "published_at": "2026-11-10T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 4378,
+      "likes": 109,
+      "comments": 10,
+      "channel_id": "UCsample00000000000000003",
+      "channel_title": "サンプルAI活用チャンネル（架空）",
+      "channel_subscribers": 8700,
+      "channel_video_count": 95,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "AI"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_01",
+      "url": "https://www.youtube.com/watch?v=sample_video_01",
+      "title": "【家計簿】手取り20万円の1か月をそのまま公開",
+      "published_at": "2026-11-13T10:00:00Z",
+      "duration": "6:30",
+      "duration_sec": 390,
+      "views": 3797,
+      "likes": 94,
+      "comments": 9,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_03",
+      "url": "https://www.youtube.com/watch?v=sample_video_03",
+      "title": "家計簿アプリを3つ比べてわかったこと",
+      "published_at": "2026-11-19T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 2437,
+      "likes": 60,
+      "comments": 6,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_02",
+      "url": "https://www.youtube.com/watch?v=sample_video_02",
+      "title": "固定費を見直したら毎月いくら減ったか記録した",
+      "published_at": "2026-11-27T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 1236,
+      "likes": 30,
+      "comments": 3,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    }
+  ]
+}

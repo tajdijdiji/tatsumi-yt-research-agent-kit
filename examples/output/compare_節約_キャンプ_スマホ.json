@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "kind": "compare",
+    "keywords": [
+      "節約",
+      "キャンプ",
+      "スマホ"
+    ],
+    "fetched_at": "2026-12-04T22:40:30+00:00",
+    "condition": "キーワード 節約・キャンプ・スマホ／直近90日／並び順 viewCount／最大50件ずつ",
+    "quota_used": "search 3回 + その他 6",
+    "dry_run": true
+  },
+  "rows": [
+    {
+      "video_id": "sample_video_08",
+      "url": "https://www.youtube.com/watch?v=sample_video_08",
+      "title": "子ども2人の家計簿 公開します",
+      "published_at": "2026-11-02T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 512687,
+      "likes": 12817,
+      "comments": 1281,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_07",
+      "url": "https://www.youtube.com/watch?v=sample_video_07",
+      "title": "100均で揃える節約キッチン道具10選",
+      "published_at": "2026-11-08T10:00:00Z",
+      "duration": "6:30",
+      "duration_sec": 390,
+      "views": 255807,
+      "likes": 6395,
+      "comments": 639,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_05",
+      "url": "https://www.youtube.com/watch?v=sample_video_05",
+      "title": "節約ママの1週間3000円献立",
+      "published_at": "2026-11-03T10:00:00Z",
+      "duration": "8:12",
+      "duration_sec": 492,
+      "views": 129512,
+      "likes": 3237,
+      "comments": 323,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_06",
+      "url": "https://www.youtube.com/watch?v=sample_video_06",
+      "title": "まとめ買いで食費を下げる5つのコツ",
+      "published_at": "2026-11-14T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 19557,
+      "likes": 488,
+      "comments": 48,
+      "channel_id": "UCsample00000000000000002",
+      "channel_title": "架空の節約ママ日記",
+      "channel_subscribers": 85000,
+      "channel_video_count": 420,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_04",
+      "url": "https://www.youtube.com/watch?v=sample_video_04",
+      "title": "節約しすぎて失敗した話と立て直し方",
+      "published_at": "2026-11-02T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 10779,
+      "likes": 269,
+      "comments": 26,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_01",
+      "url": "https://www.youtube.com/watch?v=sample_video_01",
+      "title": "【家計簿】手取り20万円の1か月をそのまま公開",
+      "published_at": "2026-11-13T10:00:00Z",
+      "duration": "6:30",
+      "duration_sec": 390,
+      "views": 3797,
+      "likes": 94,
+      "comments": 9,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_03",
+      "url": "https://www.youtube.com/watch?v=sample_video_03",
+      "title": "家計簿アプリを3つ比べてわかったこと",
+      "published_at": "2026-11-19T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 2437,
+      "likes": 60,
+      "comments": 6,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "家計簿",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_02",
+      "url": "https://www.youtube.com/watch?v=sample_video_02",
+      "title": "固定費を見直したら毎月いくら減ったか記録した",
+      "published_at": "2026-11-27T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 1236,
+      "likes": 30,
+      "comments": 3,
+      "channel_id": "UCsample00000000000000001",
+      "channel_title": "サンプル家計ラボ（架空）",
+      "channel_subscribers": 3200,
+      "channel_video_count": 180,
+      "tags": [
+        "架空サンプル",
+        "節約"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "節約"
+    },
+    {
+      "video_id": "sample_video_13",
+      "url": "https://www.youtube.com/watch?v=sample_video_13",
+      "title": "冬キャンプで本当に使える道具ランキング",
+      "published_at": "2026-11-04T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 913040,
+      "likes": 22826,
+      "comments": 2282,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_14",
+      "url": "https://www.youtube.com/watch?v=sample_video_14",
+      "title": "初心者がキャンプ道具を揃える順番",
+      "published_at": "2026-11-07T10:00:00Z",
+      "duration": "12:40",
+      "duration_sec": 760,
+      "views": 458916,
+      "likes": 11472,
+      "comments": 1147,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ",
+        "初心者"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_16",
+      "url": "https://www.youtube.com/watch?v=sample_video_16",
+      "title": "雨キャンプの失敗と対策まとめ",
+      "published_at": "2026-11-20T10:00:00Z",
+      "duration": "8:12",
+      "duration_sec": 492,
+      "views": 456544,
+      "likes": 11413,
+      "comments": 1141,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_15",
+      "url": "https://www.youtube.com/watch?v=sample_video_15",
+      "title": "焚き火台5種類を同じ条件で比べた",
+      "published_at": "2026-11-23T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 32943,
+      "likes": 823,
+      "comments": 82,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_17",
+      "url": "https://www.youtube.com/watch?v=sample_video_17",
+      "title": "50代からの一人キャンプ はじめての1泊",
+      "published_at": "2026-11-14T10:00:00Z",
+      "duration": "1:02:10",
+      "duration_sec": 3730,
+      "views": 5327,
+      "likes": 133,
+      "comments": 13,
+      "channel_id": "UCsample00000000000000005",
+      "channel_title": "サンプル一人キャンプ（架空）",
+      "channel_subscribers": 1900,
+      "channel_video_count": 40,
+      "tags": [
+        "架空サンプル",
+        "キャンプ",
+        "一人キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_18",
+      "url": "https://www.youtube.com/watch?v=sample_video_18",
+      "title": "軽自動車で一人キャンプ 積載のコツ",
+      "published_at": "2026-11-19T10:00:00Z",
+      "duration": "21:05",
+      "duration_sec": 1265,
+      "views": 3917,
+      "likes": 97,
+      "comments": 9,
+      "channel_id": "UCsample00000000000000005",
+      "channel_title": "サンプル一人キャンプ（架空）",
+      "channel_subscribers": 1900,
+      "channel_video_count": 40,
+      "tags": [
+        "架空サンプル",
+        "キャンプ",
+        "一人キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_19",
+      "url": "https://www.youtube.com/watch?v=sample_video_19",
+      "title": "一人キャンプの朝ごはん3品",
+      "published_at": "2026-11-08T10:00:00Z",
+      "duration": "1:02:10",
+      "duration_sec": 3730,
+      "views": 3237,
+      "likes": 80,
+      "comments": 8,
+      "channel_id": "UCsample00000000000000005",
+      "channel_title": "サンプル一人キャンプ（架空）",
+      "channel_subscribers": 1900,
+      "channel_video_count": 40,
+      "tags": [
+        "架空サンプル",
+        "キャンプ",
+        "一人キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "キャンプ"
+    },
+    {
+      "video_id": "sample_video_22",
+      "url": "https://www.youtube.com/watch?v=sample_video_22",
+      "title": "迷惑メールを止める設定 50代向け",
+      "published_at": "2026-11-10T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 158138,
+      "likes": 3953,
+      "comments": 395,
+      "channel_id": "UCsample00000000000000006",
+      "channel_title": "架空の50代からのスマホ教室",
+      "channel_subscribers": 26000,
+      "channel_video_count": 230,
+      "tags": [
+        "架空サンプル",
+        "スマホ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "スマホ"
+    },
+    {
+      "video_id": "sample_video_21",
+      "url": "https://www.youtube.com/watch?v=sample_video_21",
+      "title": "LINEの写真をまとめて保存する方法",
+      "published_at": "2026-11-16T10:00:00Z",
+      "duration": "12:40",
+      "duration_sec": 760,
+      "views": 25851,
+      "likes": 646,
+      "comments": 64,
+      "channel_id": "UCsample00000000000000006",
+      "channel_title": "架空の50代からのスマホ教室",
+      "channel_subscribers": 26000,
+      "channel_video_count": 230,
+      "tags": [
+        "架空サンプル",
+        "スマホ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "スマホ"
+    },
+    {
+      "video_id": "sample_video_20",
+      "url": "https://www.youtube.com/watch?v=sample_video_20",
+      "title": "スマホの文字を大きくする方法 3分でわかる",
+      "published_at": "2026-11-03T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 14299,
+      "likes": 357,
+      "comments": 35,
+      "channel_id": "UCsample00000000000000006",
+      "channel_title": "架空の50代からのスマホ教室",
+      "channel_subscribers": 26000,
+      "channel_video_count": 230,
+      "tags": [
+        "架空サンプル",
+        "スマホ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "スマホ"
+    },
+    {
+      "video_id": "sample_video_23",
+      "url": "https://www.youtube.com/watch?v=sample_video_23",
+      "title": "スマホの電池が長持ちする設定5つ",
+      "published_at": "2026-11-17T10:00:00Z",
+      "duration": "21:05",
+      "duration_sec": 1265,
+      "views": 5983,
+      "likes": 149,
+      "comments": 14,
+      "channel_id": "UCsample00000000000000006",
+      "channel_title": "架空の50代からのスマホ教室",
+      "channel_subscribers": 26000,
+      "channel_video_count": 230,
+      "tags": [
+        "架空サンプル",
+        "スマホ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00",
+      "keyword": "スマホ"
+    }
+  ]
+}

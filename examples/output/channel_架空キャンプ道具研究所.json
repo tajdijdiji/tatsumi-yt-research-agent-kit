@@ -1,0 +1,94 @@
+{
+  "meta": {
+    "kind": "channel",
+    "channel": "架空キャンプ道具研究所",
+    "channel_id": "UCsample00000000000000004",
+    "condition": "チャンネル「架空キャンプ道具研究所」の新しい順 最大50本",
+    "fetched_at": "2026-12-04T22:40:30+00:00",
+    "quota_used": "その他 3",
+    "dry_run": true
+  },
+  "rows": [
+    {
+      "video_id": "sample_video_15",
+      "url": "https://www.youtube.com/watch?v=sample_video_15",
+      "title": "焚き火台5種類を同じ条件で比べた",
+      "published_at": "2026-11-23T10:00:00Z",
+      "duration": "0:58",
+      "duration_sec": 58,
+      "views": 32943,
+      "likes": 823,
+      "comments": 82,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_16",
+      "url": "https://www.youtube.com/watch?v=sample_video_16",
+      "title": "雨キャンプの失敗と対策まとめ",
+      "published_at": "2026-11-20T10:00:00Z",
+      "duration": "8:12",
+      "duration_sec": 492,
+      "views": 456544,
+      "likes": 11413,
+      "comments": 1141,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_14",
+      "url": "https://www.youtube.com/watch?v=sample_video_14",
+      "title": "初心者がキャンプ道具を揃える順番",
+      "published_at": "2026-11-07T10:00:00Z",
+      "duration": "12:40",
+      "duration_sec": 760,
+      "views": 458916,
+      "likes": 11472,
+      "comments": 1147,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ",
+        "初心者"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    },
+    {
+      "video_id": "sample_video_13",
+      "url": "https://www.youtube.com/watch?v=sample_video_13",
+      "title": "冬キャンプで本当に使える道具ランキング",
+      "published_at": "2026-11-04T10:00:00Z",
+      "duration": "0:45",
+      "duration_sec": 45,
+      "views": 913040,
+      "likes": 22826,
+      "comments": 2282,
+      "channel_id": "UCsample00000000000000004",
+      "channel_title": "架空キャンプ道具研究所",
+      "channel_subscribers": 152000,
+      "channel_video_count": 610,
+      "tags": [
+        "架空サンプル",
+        "キャンプ"
+      ],
+      "fetched_at": "2026-12-04T22:40:30+00:00"
+    }
+  ]
+}

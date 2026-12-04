@@ -1,0 +1,258 @@
+{
+  "_note": "架空データ（動作確認用）。実在のチャンネル・動画ではありません。形は YouTube Data API v3 の応答に合わせています。",
+  "items": [
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000001",
+        "resourceId": {
+          "videoId": "sample_video_01"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_01"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000001",
+        "resourceId": {
+          "videoId": "sample_video_02"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_02"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000001",
+        "resourceId": {
+          "videoId": "sample_video_03"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_03"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000001",
+        "resourceId": {
+          "videoId": "sample_video_04"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_04"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000002",
+        "resourceId": {
+          "videoId": "sample_video_05"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_05"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000002",
+        "resourceId": {
+          "videoId": "sample_video_06"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_06"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000002",
+        "resourceId": {
+          "videoId": "sample_video_07"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_07"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000002",
+        "resourceId": {
+          "videoId": "sample_video_08"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_08"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000003",
+        "resourceId": {
+          "videoId": "sample_video_09"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_09"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000003",
+        "resourceId": {
+          "videoId": "sample_video_10"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_10"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000003",
+        "resourceId": {
+          "videoId": "sample_video_11"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_11"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000003",
+        "resourceId": {
+          "videoId": "sample_video_12"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_12"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000004",
+        "resourceId": {
+          "videoId": "sample_video_13"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_13"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000004",
+        "resourceId": {
+          "videoId": "sample_video_14"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_14"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000004",
+        "resourceId": {
+          "videoId": "sample_video_15"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_15"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000004",
+        "resourceId": {
+          "videoId": "sample_video_16"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_16"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000005",
+        "resourceId": {
+          "videoId": "sample_video_17"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_17"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000005",
+        "resourceId": {
+          "videoId": "sample_video_18"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_18"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000005",
+        "resourceId": {
+          "videoId": "sample_video_19"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_19"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000006",
+        "resourceId": {
+          "videoId": "sample_video_20"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_20"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000006",
+        "resourceId": {
+          "videoId": "sample_video_21"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_21"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000006",
+        "resourceId": {
+          "videoId": "sample_video_22"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_22"
+      }
+    },
+    {
+      "snippet": {
+        "playlistId": "UUsample00000000000000006",
+        "resourceId": {
+          "videoId": "sample_video_23"
+        }
+      },
+      "contentDetails": {
+        "videoId": "sample_video_23"
+      }
+    }
+  ]
+}

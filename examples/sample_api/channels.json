@@ -1,0 +1,125 @@
+{
+  "_note": "架空データ（動作確認用）。実在のチャンネル・動画ではありません。形は YouTube Data API v3 の応答に合わせています。",
+  "items": [
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000001",
+      "snippet": {
+        "title": "サンプル家計ラボ（架空）",
+        "customUrl": "@sample-kakei-lab",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000001"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "3200",
+        "viewCount": "384000",
+        "videoCount": "180",
+        "hiddenSubscriberCount": false
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000002",
+      "snippet": {
+        "title": "架空の節約ママ日記",
+        "customUrl": "@sample-setsuyaku-mama",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000002"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "85000",
+        "viewCount": "10200000",
+        "videoCount": "420",
+        "hiddenSubscriberCount": false
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000003",
+      "snippet": {
+        "title": "サンプルAI活用チャンネル（架空）",
+        "customUrl": "@sample-ai-katsuyou",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000003"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "8700",
+        "viewCount": "1044000",
+        "videoCount": "95",
+        "hiddenSubscriberCount": false
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000004",
+      "snippet": {
+        "title": "架空キャンプ道具研究所",
+        "customUrl": "@sample-camp-lab",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000004"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "152000",
+        "viewCount": "18240000",
+        "videoCount": "610",
+        "hiddenSubscriberCount": false
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000005",
+      "snippet": {
+        "title": "サンプル一人キャンプ（架空）",
+        "customUrl": "@sample-solo-camp",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000005"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "1900",
+        "viewCount": "228000",
+        "videoCount": "40",
+        "hiddenSubscriberCount": false
+      }
+    },
+    {
+      "kind": "youtube#channel",
+      "id": "UCsample00000000000000006",
+      "snippet": {
+        "title": "架空の50代からのスマホ教室",
+        "customUrl": "@sample-smartphone50",
+        "publishedAt": "2024-04-01T00:00:00Z"
+      },
+      "contentDetails": {
+        "relatedPlaylists": {
+          "uploads": "UUsample00000000000000006"
+        }
+      },
+      "statistics": {
+        "subscriberCount": "26000",
+        "viewCount": "3120000",
+        "videoCount": "230",
+        "hiddenSubscriberCount": false
+      }
+    }
+  ]
+}

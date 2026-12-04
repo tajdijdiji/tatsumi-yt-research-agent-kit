@@ -1,0 +1,543 @@
+{
+  "_note": "架空データ（動作確認用）。実在のチャンネル・動画ではありません。形は YouTube Data API v3 の応答に合わせています。",
+  "items": [
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_01",
+      "snippet": {
+        "publishedAt": "2026-11-13T10:00:00Z",
+        "channelId": "UCsample00000000000000001",
+        "title": "【家計簿】手取り20万円の1か月をそのまま公開",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル家計ラボ（架空）",
+        "tags": [
+          "架空サンプル",
+          "家計簿",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT6M30S"
+      },
+      "statistics": {
+        "viewCount": "3797",
+        "likeCount": "94",
+        "commentCount": "9"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_02",
+      "snippet": {
+        "publishedAt": "2026-11-27T10:00:00Z",
+        "channelId": "UCsample00000000000000001",
+        "title": "固定費を見直したら毎月いくら減ったか記録した",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル家計ラボ（架空）",
+        "tags": [
+          "架空サンプル",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "1236",
+        "likeCount": "30",
+        "commentCount": "3"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_03",
+      "snippet": {
+        "publishedAt": "2026-11-19T10:00:00Z",
+        "channelId": "UCsample00000000000000001",
+        "title": "家計簿アプリを3つ比べてわかったこと",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル家計ラボ（架空）",
+        "tags": [
+          "架空サンプル",
+          "家計簿",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT58S"
+      },
+      "statistics": {
+        "viewCount": "2437",
+        "likeCount": "60",
+        "commentCount": "6"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_04",
+      "snippet": {
+        "publishedAt": "2026-11-02T10:00:00Z",
+        "channelId": "UCsample00000000000000001",
+        "title": "節約しすぎて失敗した話と立て直し方",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル家計ラボ（架空）",
+        "tags": [
+          "架空サンプル",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT58S"
+      },
+      "statistics": {
+        "viewCount": "10779",
+        "likeCount": "269",
+        "commentCount": "26"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_05",
+      "snippet": {
+        "publishedAt": "2026-11-03T10:00:00Z",
+        "channelId": "UCsample00000000000000002",
+        "title": "節約ママの1週間3000円献立",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の節約ママ日記",
+        "tags": [
+          "架空サンプル",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT8M12S"
+      },
+      "statistics": {
+        "viewCount": "129512",
+        "likeCount": "3237",
+        "commentCount": "323"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_06",
+      "snippet": {
+        "publishedAt": "2026-11-14T10:00:00Z",
+        "channelId": "UCsample00000000000000002",
+        "title": "まとめ買いで食費を下げる5つのコツ",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の節約ママ日記",
+        "tags": [
+          "架空サンプル",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT58S"
+      },
+      "statistics": {
+        "viewCount": "19557",
+        "likeCount": "488",
+        "commentCount": "48"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_07",
+      "snippet": {
+        "publishedAt": "2026-11-08T10:00:00Z",
+        "channelId": "UCsample00000000000000002",
+        "title": "100均で揃える節約キッチン道具10選",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の節約ママ日記",
+        "tags": [
+          "架空サンプル",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT6M30S"
+      },
+      "statistics": {
+        "viewCount": "255807",
+        "likeCount": "6395",
+        "commentCount": "639"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_08",
+      "snippet": {
+        "publishedAt": "2026-11-02T10:00:00Z",
+        "channelId": "UCsample00000000000000002",
+        "title": "子ども2人の家計簿 公開します",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の節約ママ日記",
+        "tags": [
+          "架空サンプル",
+          "家計簿",
+          "節約"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "512687",
+        "likeCount": "12817",
+        "commentCount": "1281"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_09",
+      "snippet": {
+        "publishedAt": "2026-11-02T10:00:00Z",
+        "channelId": "UCsample00000000000000003",
+        "title": "Claude Codeで毎朝のニュース要約を自動化してみた",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプルAI活用チャンネル（架空）",
+        "tags": [
+          "架空サンプル",
+          "AI"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT8M12S"
+      },
+      "statistics": {
+        "viewCount": "28024",
+        "likeCount": "700",
+        "commentCount": "70"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_10",
+      "snippet": {
+        "publishedAt": "2026-11-28T10:00:00Z",
+        "channelId": "UCsample00000000000000003",
+        "title": "AIで議事録を作る手順 初心者向け",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプルAI活用チャンネル（架空）",
+        "tags": [
+          "架空サンプル",
+          "AI",
+          "初心者"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT8M12S"
+      },
+      "statistics": {
+        "viewCount": "4320",
+        "likeCount": "108",
+        "commentCount": "10"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_11",
+      "snippet": {
+        "publishedAt": "2026-11-05T10:00:00Z",
+        "channelId": "UCsample00000000000000003",
+        "title": "ChatGPTとClaudeを仕事で使い分ける3つの基準",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプルAI活用チャンネル（架空）",
+        "tags": [
+          "架空サンプル",
+          "AI"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "9846",
+        "likeCount": "246",
+        "commentCount": "24"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_12",
+      "snippet": {
+        "publishedAt": "2026-11-10T10:00:00Z",
+        "channelId": "UCsample00000000000000003",
+        "title": "AIに家計簿を整理させてみた結果",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプルAI活用チャンネル（架空）",
+        "tags": [
+          "架空サンプル",
+          "家計簿",
+          "AI"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "4378",
+        "likeCount": "109",
+        "commentCount": "10"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_13",
+      "snippet": {
+        "publishedAt": "2026-11-04T10:00:00Z",
+        "channelId": "UCsample00000000000000004",
+        "title": "冬キャンプで本当に使える道具ランキング",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空キャンプ道具研究所",
+        "tags": [
+          "架空サンプル",
+          "キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "913040",
+        "likeCount": "22826",
+        "commentCount": "2282"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_14",
+      "snippet": {
+        "publishedAt": "2026-11-07T10:00:00Z",
+        "channelId": "UCsample00000000000000004",
+        "title": "初心者がキャンプ道具を揃える順番",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空キャンプ道具研究所",
+        "tags": [
+          "架空サンプル",
+          "キャンプ",
+          "初心者"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT12M40S"
+      },
+      "statistics": {
+        "viewCount": "458916",
+        "likeCount": "11472",
+        "commentCount": "1147"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_15",
+      "snippet": {
+        "publishedAt": "2026-11-23T10:00:00Z",
+        "channelId": "UCsample00000000000000004",
+        "title": "焚き火台5種類を同じ条件で比べた",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空キャンプ道具研究所",
+        "tags": [
+          "架空サンプル",
+          "キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT58S"
+      },
+      "statistics": {
+        "viewCount": "32943",
+        "likeCount": "823",
+        "commentCount": "82"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_16",
+      "snippet": {
+        "publishedAt": "2026-11-20T10:00:00Z",
+        "channelId": "UCsample00000000000000004",
+        "title": "雨キャンプの失敗と対策まとめ",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空キャンプ道具研究所",
+        "tags": [
+          "架空サンプル",
+          "キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT8M12S"
+      },
+      "statistics": {
+        "viewCount": "456544",
+        "likeCount": "11413",
+        "commentCount": "1141"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_17",
+      "snippet": {
+        "publishedAt": "2026-11-14T10:00:00Z",
+        "channelId": "UCsample00000000000000005",
+        "title": "50代からの一人キャンプ はじめての1泊",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル一人キャンプ（架空）",
+        "tags": [
+          "架空サンプル",
+          "キャンプ",
+          "一人キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT1H2M10S"
+      },
+      "statistics": {
+        "viewCount": "5327",
+        "likeCount": "133",
+        "commentCount": "13"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_18",
+      "snippet": {
+        "publishedAt": "2026-11-19T10:00:00Z",
+        "channelId": "UCsample00000000000000005",
+        "title": "軽自動車で一人キャンプ 積載のコツ",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル一人キャンプ（架空）",
+        "tags": [
+          "架空サンプル",
+          "キャンプ",
+          "一人キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT21M5S"
+      },
+      "statistics": {
+        "viewCount": "3917",
+        "likeCount": "97",
+        "commentCount": "9"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_19",
+      "snippet": {
+        "publishedAt": "2026-11-08T10:00:00Z",
+        "channelId": "UCsample00000000000000005",
+        "title": "一人キャンプの朝ごはん3品",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "サンプル一人キャンプ（架空）",
+        "tags": [
+          "架空サンプル",
+          "キャンプ",
+          "一人キャンプ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT1H2M10S"
+      },
+      "statistics": {
+        "viewCount": "3237",
+        "likeCount": "80",
+        "commentCount": "8"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_20",
+      "snippet": {
+        "publishedAt": "2026-11-03T10:00:00Z",
+        "channelId": "UCsample00000000000000006",
+        "title": "スマホの文字を大きくする方法 3分でわかる",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の50代からのスマホ教室",
+        "tags": [
+          "架空サンプル",
+          "スマホ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "14299",
+        "likeCount": "357",
+        "commentCount": "35"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_21",
+      "snippet": {
+        "publishedAt": "2026-11-16T10:00:00Z",
+        "channelId": "UCsample00000000000000006",
+        "title": "LINEの写真をまとめて保存する方法",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の50代からのスマホ教室",
+        "tags": [
+          "架空サンプル",
+          "スマホ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT12M40S"
+      },
+      "statistics": {
+        "viewCount": "25851",
+        "likeCount": "646",
+        "commentCount": "64"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_22",
+      "snippet": {
+        "publishedAt": "2026-11-10T10:00:00Z",
+        "channelId": "UCsample00000000000000006",
+        "title": "迷惑メールを止める設定 50代向け",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の50代からのスマホ教室",
+        "tags": [
+          "架空サンプル",
+          "スマホ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT45S"
+      },
+      "statistics": {
+        "viewCount": "158138",
+        "likeCount": "3953",
+        "commentCount": "395"
+      }
+    },
+    {
+      "kind": "youtube#video",
+      "id": "sample_video_23",
+      "snippet": {
+        "publishedAt": "2026-11-17T10:00:00Z",
+        "channelId": "UCsample00000000000000006",
+        "title": "スマホの電池が長持ちする設定5つ",
+        "description": "これは動作確認用の架空データです。",
+        "channelTitle": "架空の50代からのスマホ教室",
+        "tags": [
+          "架空サンプル",
+          "スマホ"
+        ]
+      },
+      "contentDetails": {
+        "duration": "PT21M5S"
+      },
+      "statistics": {
+        "viewCount": "5983",
+        "likeCount": "149",
+        "commentCount": "14"
+      }
+    }
+  ]
+}
