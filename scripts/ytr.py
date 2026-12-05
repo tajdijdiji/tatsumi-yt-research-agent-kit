@@ -16,7 +16,10 @@ APIキーが無くても --dry-run で examples/sample_api の架空データを
 
 方針（YouTube API デベロッパーポリシーに合わせています）
 - 数字は API の値をそのまま出します。独自の指標（比率・スコア）は作りません。
-- 取ったデータには取得日時を付け、30日を過ぎたら clean で消します。
+- 取ったデータには取得日時を付け、30日を過ぎたら clean で消します（--days に30より大きい値を入れても30で消します）。
+- 再生回数と登録者数の比べ（比率・「上回った」判定）もしません。両方の数字を並べ、見比べは人が行います。
+- 長く残す企画ボードには、他チャンネルの題名・数字を写さず URL だけを載せます。
+- 根拠: developers.google.com/youtube/terms/developer-policies III.E.4.b・d・h（2026-12-05 原文確認。README「規約について」）
 - 投稿・コメント・高評価など「書き込み」は一切しません。
 """
 import argparse
@@ -321,11 +324,13 @@ def report_common(rows, top=10):
     by_views = sorted([r for r in rows if r["views"] is not None], key=lambda r: -r["views"])
     lines.append("## 再生回数が多い順 上位%d本" % min(top, len(by_views)))
     lines.extend(video_line(r) for r in by_views[:top])
-    over = [r for r in by_views if r["channel_subscribers"] and r["views"] > r["channel_subscribers"]]
+    # 再生回数と登録者数の比べ（比率・「上回った」の判定）は、API の数字から新しい指標を作ることになるので行わない
+    # （YouTube API デベロッパー ポリシー III.E.4.h）。両方の数字を並べて載せ、見比べは人が行う。
+    small_v = [r for r in by_views if r["channel_subscribers"] is not None and r["channel_subscribers"] < 10000]
     lines.append("")
-    lines.append("## 再生回数がチャンネル登録者数を上回っている動画（%d本）" % len(over))
-    lines.append("登録者以外にも届いた可能性がある動画です。テーマ・切り口・サムネの方向を人の目で見比べてください。")
-    lines.extend(video_line(r) for r in over[:top]) if over else lines.append("- 該当なし")
+    lines.append("## 登録者1万人未満のチャンネルの動画（再生回数の多い順・%d本）" % len(small_v))
+    lines.append("再生回数と登録者数は API の値をそのまま並べています。登録者の外まで届いたかどうかは、人の目で見比べてください。")
+    lines.extend(video_line(r) for r in small_v[:top]) if small_v else lines.append("- 該当なし")
     small = sorted({(r["channel_title"], r["channel_subscribers"]) for r in rows
                     if r["channel_subscribers"] is not None and r["channel_subscribers"] < 10000}, key=lambda x: x[1])
     lines.append("")
@@ -509,11 +514,9 @@ def cmd_compare(args):
             r["keyword"] = kw
         all_rows += rows
         by_views = sorted([r for r in rows if r["views"] is not None], key=lambda r: -r["views"])
-        over = [r for r in by_views if r["channel_subscribers"] and r["views"] > r["channel_subscribers"]]
         small = {r["channel_id"] for r in rows if r["channel_subscribers"] is not None and r["channel_subscribers"] < 10000}
         body += ["## 「%s」" % kw,
                  "- 取れた動画: %d本 ／ チャンネル: %d件" % (len(rows), len(chans)),
-                 "- 再生が登録者を上回る動画: %d本" % len(over),
                  "- 登録者1万人未満のチャンネル: %d件" % len(small),
                  "- 再生回数の多い順 上位3本:"]
         body += ["  " + video_line(r).replace("\n", "\n  ") for r in by_views[:3]]
@@ -542,9 +545,9 @@ def cmd_board(args):
     tpl_path = os.path.join(ROOT, "templates", "idea_board.md")
     with open(tpl_path, encoding="utf-8") as f:
         tpl = f.read()
-    refs = "\n".join("%d. %s\n   - %s ／ 再生 %s ／ %s（登録者 %s）" % (
-        i + 1, r["title"], r["url"], fmt_num(r["views"]), r["channel_title"], fmt_num(r["channel_subscribers"]))
-        for i, r in enumerate(rows))
+    # 企画ボードは30日を過ぎても残すので、他チャンネルの題名・数字は写さず URL だけを載せる
+    # （Non-Authorized Data の保存は30日まで。YouTube API デベロッパー ポリシー III.E.4.b・d）
+    refs = "\n".join("%d. %s" % (i + 1, r["url"]) for i, r in enumerate(rows))
     out = tpl.replace("{{SOURCE}}", os.path.basename(args.source)).replace("{{FETCHED_AT}}", data["meta"]["fetched_at"]) \
              .replace("{{REFERENCES}}", refs or "（参考動画なし）")
     dst = args.out or os.path.join(os.path.dirname(os.path.abspath(args.source)), "%s_idea_board.md" % stamp())
@@ -594,13 +597,25 @@ def cmd_check_board(args):
 
 
 def list_expired(d, days=RETENTION_DAYS):
+    """取得から days 日（上限30日）を過ぎた search / channel / compare の .md・.csv・.json。
+
+    取得日時はファイル名の先頭（YYYYMMDD-HHMM）と更新日時の古いほうで判断する（コピーで更新日時が変わっても長く残らないように）。
+    """
+    days = min(days, RETENTION_DAYS)
     if not os.path.isdir(d):
         return []
     limit = dt.datetime.now().timestamp() - days * 86400
     out = []
     for n in os.listdir(d):
         p = os.path.join(d, n)
-        if os.path.isfile(p) and re.match(r"\d{8}-\d{4}_(search|channel|compare)_", n) and os.path.getmtime(p) < limit:
+        m = re.match(r"(\d{8}-\d{4})_(search|channel|compare)_", n)
+        if not (m and os.path.isfile(p)):
+            continue
+        try:
+            t = min(dt.datetime.strptime(m.group(1), "%Y%m%d-%H%M").timestamp(), os.path.getmtime(p))
+        except ValueError:
+            t = os.path.getmtime(p)
+        if t < limit:
             out.append(p)
     return out
 
@@ -667,7 +682,7 @@ def main(argv=None):
     sp.add_argument("--source", help="参考にした .json（タイトルの丸写しを調べる）")
     sp.set_defaults(func=cmd_check_board)
     sp = sub.add_parser("clean", help="30日を過ぎた取得データを消す")
-    sp.add_argument("--days", type=int, default=RETENTION_DAYS)
+    sp.add_argument("--days", type=int, default=RETENTION_DAYS, help="何日を過ぎたら消すか（上限30。それより大きい値は30として扱う）")
     sp.add_argument("--yes", action="store_true")
     sp.add_argument("--out")
     sp.set_defaults(func=cmd_clean)

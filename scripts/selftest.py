@@ -63,6 +63,17 @@ def main():
     results.append((not os.path.exists(old), "clean 後に古いファイルが消えた", "-", "-"))
     results.append((os.path.exists(good), "clean は企画ボードを消さない", "-", "-"))
 
+    # YouTube API デベロッパー ポリシー（README「根拠」）に沿っているかを中身で確かめる
+    md = open(src[:-5] + ".md", encoding="utf-8").read()
+    results.append(("上回" not in md and "倍" not in md and "比率" not in md.split("> ")[0], "レポートに独自の指標（比率・倍率・上回り判定）が無い", "-", "-"))
+    btxt = open(board, encoding="utf-8").read()
+    results.append((rows[0]["title"] not in btxt and "再生 " not in btxt, "企画ボードに他チャンネルの題名・数字を写さない", "-", "-"))
+    old31 = os.path.join(tmp, "20250101-0000_channel_old31.json")
+    open(old31, "w").write("{}")
+    os.utime(old31, (0, 0))
+    run("clean（--days 90 でも30日で消す）", ["clean", "--yes", "--days", "90", "--out", tmp])
+    results.append((not os.path.exists(old31), "保存期限は30日より長くできない", "-", "-"))
+
     for ok, name, code, exp in results:
         print("%s  %s" % ("OK" if ok else "NG", name) + ("" if ok else "（終了コード %s / 期待 %s）" % (code, exp)))
     bad = [r for r in results if not r[0]]

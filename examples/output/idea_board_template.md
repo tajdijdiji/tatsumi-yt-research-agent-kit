@@ -1,28 +1,19 @@
 # 企画ボード
 
-- 元データ: search_節約_家計簿.json（取得日時 UTC 2026-12-04T22:40:30+00:00）
+- 元データ: search_節約_家計簿.json（取得日時 UTC 2026-12-05T06:20:08+00:00）
 - 作った人: 【名前】
 - チャンネルの方針: 【誰に・何を届けるチャンネルか 1行】
 
-## 参考にした動画（数字は YouTube Data API の値そのまま）
-1. 子ども2人の家計簿 公開します
-   - https://www.youtube.com/watch?v=sample_video_08 ／ 再生 512,687 ／ 架空の節約ママ日記（登録者 85,000）
-2. 100均で揃える節約キッチン道具10選
-   - https://www.youtube.com/watch?v=sample_video_07 ／ 再生 255,807 ／ 架空の節約ママ日記（登録者 85,000）
-3. 節約ママの1週間3000円献立
-   - https://www.youtube.com/watch?v=sample_video_05 ／ 再生 129,512 ／ 架空の節約ママ日記（登録者 85,000）
-4. まとめ買いで食費を下げる5つのコツ
-   - https://www.youtube.com/watch?v=sample_video_06 ／ 再生 19,557 ／ 架空の節約ママ日記（登録者 85,000）
-5. 節約しすぎて失敗した話と立て直し方
-   - https://www.youtube.com/watch?v=sample_video_04 ／ 再生 10,779 ／ サンプル家計ラボ（架空）（登録者 3,200）
-6. AIに家計簿を整理させてみた結果
-   - https://www.youtube.com/watch?v=sample_video_12 ／ 再生 4,378 ／ サンプルAI活用チャンネル（架空）（登録者 8,700）
-7. 【家計簿】手取り20万円の1か月をそのまま公開
-   - https://www.youtube.com/watch?v=sample_video_01 ／ 再生 3,797 ／ サンプル家計ラボ（架空）（登録者 3,200）
-8. 家計簿アプリを3つ比べてわかったこと
-   - https://www.youtube.com/watch?v=sample_video_03 ／ 再生 2,437 ／ サンプル家計ラボ（架空）（登録者 3,200）
-9. 固定費を見直したら毎月いくら減ったか記録した
-   - https://www.youtube.com/watch?v=sample_video_02 ／ 再生 1,236 ／ サンプル家計ラボ（架空）（登録者 3,200）
+## 参考にした動画（URL だけ。題名・数字は元データ側で見る。元データは取得から30日で消えます）
+1. https://www.youtube.com/watch?v=sample_video_08
+2. https://www.youtube.com/watch?v=sample_video_07
+3. https://www.youtube.com/watch?v=sample_video_05
+4. https://www.youtube.com/watch?v=sample_video_06
+5. https://www.youtube.com/watch?v=sample_video_04
+6. https://www.youtube.com/watch?v=sample_video_12
+7. https://www.youtube.com/watch?v=sample_video_01
+8. https://www.youtube.com/watch?v=sample_video_03
+9. https://www.youtube.com/watch?v=sample_video_02
 
 ## 企画案
 競合からは「テーマ」と「切り口の型」だけを学びます。タイトル・台本・映像は写しません。
